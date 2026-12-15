@@ -1,25 +1,42 @@
 apiVersion: v2
 name: oodle-k8s-observability
-description: A Helm chart for Oodle Kubernetes observability stack
+description: One Helm chart that sends a cluster's metrics, logs and traces to Oodle. Oodle is observability built for agents.
 type: application
-version: 1.2.2
+version: 1.2.3
 appVersion: "1.2.2"
 home: https://github.com/oodle-ai/oodle-k8s-observability-helm
 sources:
   - https://github.com/oodle-ai/oodle-k8s-observability-helm
   - https://github.com/oodle-ai/helm-charts
   - https://github.com/oodle-ai/oodle-k8s-auto-instrumentation-helm
+icon: https://www.oodle.ai/img/logo_square.png
 maintainers:
   - name: Oodle AI
+    email: support@oodle.ai
     url: https://oodle.ai
 keywords:
-  - monitoring
+  - oodle
   - observability
-  - metrics
-  - prometheus
+  - monitoring
   - kubernetes
-  - eBPF
+  - kubernetes-monitoring
+  - metrics
+  - logs
+  - log-management
+  - prometheus
+  - opentelemetry
   - instrumentation
+  - apm
+annotations:
+  artifacthub.io/category: monitoring-logging
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: Oodle
+      url: https://oodle.ai
+    - name: Setup guide
+      url: https://docs.oodle.ai/integrations/metrics/kubernetes/
+    - name: support
+      url: https://github.com/oodle-ai/oodle-k8s-observability-helm/issues
 
 dependencies:
   # >= 1.2.21 is required: earlier versions default beyla.env.BEYLA_KUBE_CLUSTER_NAME
