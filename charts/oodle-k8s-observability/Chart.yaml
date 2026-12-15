@@ -1,6 +1,6 @@
 apiVersion: v2
 name: oodle-k8s-observability
-description: One Helm chart that sends a cluster's metrics, logs and traces to Oodle. Oodle is observability built for agents.
+description: One Helm chart that sends a Kubernetes cluster's metrics, logs and traces to Oodle. Oodle is observability built for agents.
 type: application
 version: 1.2.3
 appVersion: "1.2.2"
@@ -26,6 +26,7 @@ keywords:
   - prometheus
   - opentelemetry
   - instrumentation
+  - eBPF
   - apm
 annotations:
   artifacthub.io/category: monitoring-logging
