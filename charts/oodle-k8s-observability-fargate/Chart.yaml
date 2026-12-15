@@ -1,26 +1,41 @@
 apiVersion: v2
 name: oodle-k8s-observability-fargate
-description: A Helm chart for Oodle Kubernetes observability on EKS Fargate
+description: One Helm chart that sends an EKS Fargate cluster's metrics, logs and traces to Oodle. Oodle is observability built for agents.
 type: application
-version: 0.2.2
+version: 0.2.3
 appVersion: "0.2.1"
 home: https://github.com/oodle-ai/oodle-k8s-observability-helm
 sources:
   - https://github.com/oodle-ai/oodle-k8s-observability-helm
   - https://github.com/oodle-ai/helm-charts
+icon: https://www.oodle.ai/img/logo_square.png
 maintainers:
   - name: Oodle AI
+    email: support@oodle.ai
     url: https://oodle.ai
 keywords:
-  - monitoring
+  - oodle
   - observability
-  - metrics
-  - traces
-  - logs
+  - monitoring
   - kubernetes
-  - fargate
+  - kubernetes-monitoring
   - eks
+  - fargate
+  - metrics
+  - logs
+  - traces
   - opentelemetry
+annotations:
+  artifacthub.io/category: monitoring-logging
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: Oodle
+      url: https://oodle.ai
+    - name: support
+      url: https://github.com/oodle-ai/oodle-k8s-observability-helm/issues
+  artifacthub.io/images: |
+    - name: otel-gateway
+      image: otel/opentelemetry-collector-contrib:0.139.0
 
 dependencies:
   - name: kubernetes-event-exporter
